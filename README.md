@@ -8,6 +8,11 @@ PIB, Union Budget), building toward SQL analysis, an Excel workbook and a
 dashboard. Every data row carries its source name and URL; numbers that could
 not be verified are not in the data.
 
+**Live demo (code-built dashboard):**
+https://muse.ai/s/defence-dashboard-demo-xnk77lmpxi14j/3I0gRuMJvG1njfWMsYzybRoc5do0Bv-9PHVs-kB4sBs
+— a glowing web version of the dashboard built with code. The Power BI
+dashboard (flat, sober) is assembled separately from `dashboard/`.
+
 ## Early signals in the data (Module 1)
 
 - Russia's share of India's major arms imports fell **70% (2011–15) → 51%
