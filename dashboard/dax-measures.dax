@@ -1,0 +1,68 @@
+// Module 6 — DAX measures for the Midnight Cyan dashboard.
+// Paste each measure into Power BI (Modeling > New measure).
+// SIPRI shares are volume (TIV), not money.
+
+Russia Share Latest =
+CALCULATE (
+    MAX ( SupplierShares[share_of_india_imports_pct] ),
+    SupplierShares[supplier] = "Russia",
+    SupplierShares[period] = "2021-25"
+)
+
+Russia Share First =
+CALCULATE (
+    MAX ( SupplierShares[share_of_india_imports_pct] ),
+    SupplierShares[supplier] = "Russia",
+    SupplierShares[period] = "2011-15"
+)
+
+Russia Share Drop Points =
+[Russia Share First] - [Russia Share Latest]
+
+Top3 Supplier Share Latest =
+CALCULATE (
+    SUM ( SupplierShares[share_of_india_imports_pct] ),
+    SupplierShares[period] = "2021-25"
+)
+
+Exports Latest =
+CALCULATE (
+    MAX ( ExportsProduction[defence_exports_crore] ),
+    ExportsProduction[financial_year] = "2025-26"
+)
+
+Production Latest =
+CALCULATE (
+    MAX ( ExportsProduction[indigenous_production_crore] ),
+    ExportsProduction[financial_year] = "2025-26"
+)
+
+Exports Growth Multiple =
+DIVIDE (
+    [Exports Latest],
+    CALCULATE (
+        MAX ( ExportsProduction[defence_exports_crore] ),
+        ExportsProduction[financial_year] = "2013-14"
+    )
+)
+
+Exports Pct Of Production =
+DIVIDE ( [Exports Latest], [Production Latest] ) * 100
+
+Capital Share Of Budget Latest =
+DIVIDE (
+    CALCULATE (
+        MAX ( Budget[capital_outlay_crore] ),
+        Budget[financial_year] = "2026-27"
+    ),
+    CALCULATE (
+        MAX ( Budget[total_budget_crore] ),
+        Budget[financial_year] = "2026-27"
+    )
+) * 100
+
+Global Import Rank Latest =
+CALCULATE (
+    MAX ( ImportPosition[global_rank] ),
+    ImportPosition[period] = "2021-25"
+)

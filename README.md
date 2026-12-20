@@ -22,13 +22,19 @@ not be verified are not in the data.
 - [x] Module 1 — Data collection (curated, fully sourced CSVs)
 - [x] Dashboard design locked (20 Dec 2026, Midnight Cyan Glass) — spec and
   reference in `docs/dashboard-lock.md`; mock numbers are sample only
-- [ ] Module 2 — Cleaning + SQLite
-- [ ] Module 3 — SQL queries (supplier concentration, growth rates)
-- [ ] Module 4 — Pandas EDA
-- [ ] Module 5 — Excel workbook
-- [ ] Module 6 — Dashboard (Power BI + screenshots)
-- [ ] Module 7 — Insights + 2030–36 scenario estimate
-- [ ] Module 8 — Resume bullets + viva prep
+- [x] Module 2 — Cleaning + SQLite (`src/build_db.py`, `sql/schema.sql`)
+- [x] Module 3 — SQL queries, 10 questions (`sql/queries.sql`,
+  results in `docs/sql-results.md`)
+- [x] Module 4 — Pandas EDA (`src/eda.py`, chart-ready tables in
+  `data/derived/`, findings in `docs/eda-insights.md`)
+- [x] Module 5 — Excel workbook builder (`src/build_excel.py`,
+  guide in `docs/excel-guide.md`)
+- [x] Module 6 — Dashboard data model + 10 DAX measures + build guide
+  (`dashboard/`); **Power BI assembly on laptop still pending** — the
+  .pbix and screenshots come from that sitting
+- [x] Module 7 — Insights + 2030–36 scenario estimate (`docs/insights.md`)
+- [x] Module 8 — Resume bullets + viva prep (`docs/resume-bullets.md`,
+  `docs/viva-qa.md`)
 
 ## Data (`data/`)
 
@@ -56,8 +62,11 @@ not be verified are not in the data.
 - Official figures get revised (e.g. Russia 2016–20: 49% → 51% across SIPRI
   vintages); the latest vintage is used and noted.
 
-## Run the data check
+## Run it
 
 ```bash
-python3 src/check_data.py
+python3 src/check_data.py    # verify sourced CSVs
+python3 src/build_db.py      # build SQLite db (artefact, not committed)
+python3 src/eda.py           # regenerate data/derived/ tables
+python3 src/build_excel.py   # regenerate Excel workbook (not committed)
 ```
