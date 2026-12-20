@@ -1,0 +1,8 @@
+period,supplier,share_of_india_imports_pct,source_name,source_url,note
+2011-15,Russia,70,SIPRI Trends in International Arms Transfers 2025 (Mar 2026),https://www.sipri.org/sites/default/files/2026-03/fs_2603_at_2025.pdf,Share of volume of major arms imports (TIV)
+2016-20,Russia,51,SIPRI Trends in International Arms Transfers 2025 (Mar 2026),https://www.sipri.org/sites/default/files/2026-03/fs_2603_at_2025.pdf,Latest database vintage; earlier SIPRI release reported 49
+2016-20,France,18,SIPRI Trends in International Arms Transfers 2020 (Mar 2021) via The Hindu,https://www.thehindu.com/news/national/indias-arms-imports-decreased-by-33-between-201115-and-201620/article34075506.ece,Second largest supplier in period
+2016-20,Israel,13,SIPRI Trends in International Arms Transfers 2020 (Mar 2021) via The Hindu,https://www.thehindu.com/news/national/indias-arms-imports-decreased-by-33-between-201115-and-201620/article34075506.ece,Third largest supplier in period
+2021-25,Russia,40,SIPRI Trends in International Arms Transfers 2025 (Mar 2026),https://www.sipri.org/sites/default/files/2026-03/fs_2603_at_2025.pdf,Largest supplier
+2021-25,France,29,SIPRI Trends in International Arms Transfers 2025 (Mar 2026),https://www.sipri.org/sites/default/files/2026-03/fs_2603_at_2025.pdf,Second largest supplier; India was largest recipient of French exports (24% of France total)
+2021-25,Israel,15,SIPRI Trends in International Arms Transfers 2025 (Mar 2026),https://www.sipri.org/sites/default/files/2026-03/fs_2603_at_2025.pdf,Third largest supplier
